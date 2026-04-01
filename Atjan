@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Survey Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      text-align: center;
+      padding: 50px;
+    }
+
+    .container {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    input {
+      width: 90%;
+      padding: 8px;
+      margin: 10px 0;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    #prank {
+      display: none;
+      font-size: 24px;
+      color: red;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container" id="formBox">
+  <h2>Quick Survey</h2>
+
+  <input type="text" placeholder="Your Name"><br>
+  <input type="text" placeholder="Your Crush Name"><br>
+  <input type="number" placeholder="Your Age"><br>
+
+  <button onclick="prank()">Submit</button>
+</div>
+
+<div id="prank">
+  😂 Happy April Fool! 😂  
+  <br><br>
+  Tu fas gaya bhai 😆
+</div>
+
+<script>
+  function prank() {
+    document.getElementById("formBox").style.display = "none";
+    document.getElementById("prank").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
